@@ -7,10 +7,10 @@ title: PekkiBuilds
 
 Public privacy and support information for our apps. / Sovellustemme tietosuoja- ja tukitiedot.
 
-## VolutionUp
+## Proge
 
-- [Privacy policy / Tietosuojaseloste](/volutionup/privacy.html)
-- [Support / Tuki](/volutionup/support.html)
+- [Privacy policy / Tietosuojaseloste](/proge/privacy.html)
+- [Support / Tuki](/proge/support.html)
 
 ## Abstainr
 

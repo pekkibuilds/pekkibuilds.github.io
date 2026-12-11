@@ -1,15 +1,15 @@
 ---
 layout: page
-title: VolutionUp privacy policy / tietosuojaseloste
+title: Proge privacy policy / tietosuojaseloste
 ---
 
-# VolutionUp privacy policy / tietosuojaseloste
+# Proge privacy policy / tietosuojaseloste
 
 ## Suomi
 
 **Voimassa alkaen:** 3.10.2026
 
-VolutionUp-sovelluksen tarjoaa Pekki Taari. Tietosuojaa koskevat kysymykset ja tietopyynnöt voi lähettää osoitteeseen [taaripekki@gmail.com](mailto:taaripekki@gmail.com).
+Proge-sovelluksen tarjoaa Pekki Taari. Tietosuojaa koskevat kysymykset ja tietopyynnöt voi lähettää osoitteeseen [taaripekki@gmail.com](mailto:taaripekki@gmail.com).
 
 ### Mitä tietoja käsittelemme
 
@@ -37,7 +37,7 @@ Päivitämme tätä selostetta, jos sovelluksen tietojenkäsittely muuttuu. Uusi
 
 **Effective date:** 3 October 2026
 
-VolutionUp is provided by Pekki Taari. For privacy questions and requests concerning your data, contact [taaripekki@gmail.com](mailto:taaripekki@gmail.com).
+Proge is provided by Pekki Taari. For privacy questions and requests concerning your data, contact [taaripekki@gmail.com](mailto:taaripekki@gmail.com).
 
 ### Data we process
 
