@@ -7,10 +7,10 @@ title: PekkiBuilds
 
 Public privacy and support information for our apps. / Sovellustemme tietosuoja- ja tukitiedot.
 
-## Proge
+## Fitessi
 
-- [Privacy policy / Tietosuojaseloste](/proge/privacy.html)
-- [Support / Tuki](/proge/support.html)
+- [Privacy policy / Tietosuojaseloste](/fitessi/privacy.html)
+- [Support / Tuki](/fitessi/support.html)
 
 ## Abstainr
 
